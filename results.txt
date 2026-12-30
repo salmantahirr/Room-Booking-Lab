@@ -1,0 +1,10 @@
+Confirmed 1
+Confirmed 2
+Confirmed 3
+Rejected 550 560 Room occupied
+Rejected 539 541 Room occupied
+Rejected 500 700 Room occupied
+Rejected 540 600 Room occupied
+Rejected 660 660 CHECK constraint failed: 0<=start AND start<finish AND finish<=1440
+Rejected 1440 1450 CHECK constraint failed: 0<=start AND start<finish AND finish<=1440
+9 checks passed
